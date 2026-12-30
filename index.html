@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça nossa pizzaria, explore o cardápio e encontre sua pizza favorita.">
+
+    <title>(Nome da Pizzzaria) | Pizzaria</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- 01. CABEÇALHO -->
+    <header id="inicio">
+
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                (Nome da Pizzzaria)
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#promocoes">Promoções</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <a href="#cardapio" class="btn-pedido">
+                Fazer pedido
+            </a>
+
+            <button class="menu-mobile" aria-label="Abrir menu">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- 02. APRESENTAÇÃO -->
+        <section class="hero">
+
+            <div class="hero-conteudo">
+
+                <span class="subtitulo">
+                    AUTÊNTICA PIZZA ITALIANA
+                </span>
+
+                <h1>
+                    O verdadeiro sabor da Itália!
+                </h1>
+
+                <p>
+                    Ingredientes selecionados, massa artesanal
+                    e sabores preparados especialmente para você.
+                </p>
+
+                <a href="#cardapio" class="btn-principal">
+                    Conheça nosso cardápio
+                </a>
+
+            </div>
+
+            <div class="hero-imagem">
+                <img src="assets/hero-pizza.png" alt="Pizza artesanal italiana">
+            </div>
+
+        </section>
+
+
+        <!-- 03. SOBRE A PIZZARIA -->
+        <section class="sobre" id="sobre">
+
+            <div class="sobre-imagem">
+                <img src="assets/sobre-pizzaria.png" alt="Preparação de pizza artesanal">
+            </div>
+
+            <div class="sobre-conteudo">
+
+                <span class="subtitulo">
+                    NOSSA HISTÓRIA
+                </span>
+
+                <h2>
+                    Paixão pela verdadeira pizza italiana
+                </h2>
+
+                <p>
+                    Nossa pizzaria nasceu da paixão pela gastronomia
+                    italiana e pelo desejo de oferecer experiências
+                    especiais através de cada pizza.
+                </p>
+
+                <a href="#cardapio" class="btn-secundario">
+                    Descubra nossos sabores
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 04. CARDÁPIO -->
+        <section class="cardapio" id="cardapio">
+
+            <div class="titulo-secao">
+
+                <span class="subtitulo">
+                    SABORES ESPECIAIS
+                </span>
+
+                <h2>
+                    Nosso Cardápio
+                </h2>
+
+                <p>
+                    Escolha seu sabor favorito e aproveite!
+                </p>
+
+            </div>
+
+            <!-- Categorias -->
+            <div class="categorias">
+
+                <button class="categoria ativa" data-categoria="todas">
+                    Todas
+                </button>
+
+                <button class="categoria" data-categoria="tradicionais">
+                    Tradicionais
+                </button>
+
+                <button class="categoria" data-categoria="especiais">
+                    Especiais
+                </button>
+
+                <button class="categoria" data-categoria="doces">
+                    Doces
+                </button>
+
+            </div>
+
+            <!-- Produtos inseridos pelo JavaScript -->
+            <div class="produtos" id="lista-produtos">
+
+            </div>
+
+        </section>
+
+
+        <!-- 05. PROMOÇÕES -->
+        <section class="promocoes" id="promocoes">
+
+            <div class="promocoes-conteudo">
+
+                <span class="subtitulo">
+                    UMA EXPERIÊNCIA ESPECIAL
+                </span>
+
+                <h2>
+                    Momentos especiais merecem uma boa pizza!
+                </h2>
+
+                <p>
+                    Confira nossas ofertas e aproveite seus
+                    sabores favoritos.
+                </p>
+
+                <a href="#contato" class="btn-principal">
+                    Consulte nossas promoções
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06. CONTATO -->
+        <section class="contato" id="contato">
+
+            <div class="titulo-secao">
+
+                <span class="subtitulo">
+                    ESTAMOS ESPERANDO VOCÊ
+                </span>
+
+                <h2>
+                    Entre em contato
+                </h2>
+
+            </div>
+
+            <div class="contato-info">
+
+                <div class="contato-item">
+                    <h3>Endereço</h3>
+                    <p>(Rua), 123</p>
+                </div>
+
+                <div class="contato-item">
+                    <h3>Funcionamento</h3>
+                    <p>Terça a domingo, das 18h às 23h</p>
+                </div>
+
+                <div class="contato-item">
+                    <h3>Telefone</h3>
+                    <p>(11) 99999-9999</p>
+                </div>
+
+            </div>
+
+            <a href="#" class="btn-whatsapp" id="link-whatsapp">
+                Fale conosco pelo WhatsApp
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- 07. RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <div class="rodape-marca">
+                <h2>(Nome da Pizzzaria)</h2>
+
+                <p>
+                    O verdadeiro sabor da Itália!
+                </p>
+            </div>
+
+            <div class="rodape-links">
+                <h3>Navegação</h3>
+
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div class="rodape-redes">
+                <h3>Redes sociais</h3>
+
+                <a href="#" id="link-instagram">Instagram</a>
+                <a href="#" id="link-facebook">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="rodape-final">
+            <p>
+                © 2027 (Nome da Pizzzaria). Todos os direitos reservados.
+            </p>
+
+            <p>
+                Template desenvolvido para personalização.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/config.js"></script>
+    <script src="js/cardapio.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

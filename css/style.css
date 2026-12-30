@@ -1,0 +1,771 @@
+
+/* =========================================
+   1. CONFIGURAÇÕES GERAIS
+========================================= */
+
+/* Cores e configurações principais */
+:root {
+    --cor-principal: #7B2525;
+    --cor-secundaria: #F5EBD8;
+    --cor-destaque: #D5A64A;
+    --cor-texto: #253B2D;
+    --cor-texto-claro: #77716A;
+    --cor-branca: #FFFFFF;
+
+    --fonte-titulo: 'Playfair Display', serif;
+    --fonte-texto: 'Montserrat', sans-serif;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Rolagem suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Configuração do corpo */
+body {
+    font-family: var(--fonte-texto);
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    overflow-x: hidden;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Botões */
+button {
+    font-family: var(--fonte-texto);
+    cursor: pointer;
+}
+
+/* Imagens */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* =========================================
+   2. CABEÇALHO (HEADER)
+========================================= */
+
+header {
+    width: 100%;
+    background-color: var(--cor-principal);
+    position: relative;
+    z-index: 10;
+}
+
+.navbar {
+    max-width: 1250px;
+    width: 90%;
+    min-height: 85px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Logo */
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--cor-destaque);
+}
+
+/* Links do menu */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--cor-secundaria);
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--cor-destaque);
+}
+
+/* Botão de pedido */
+.btn-pedido {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
+
+    padding: 13px 22px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.btn-pedido:hover {
+    background-color: var(--cor-secundaria);
+    transform: translateY(-3px);
+}
+
+/* Botão do menu mobile */
+.menu-mobile {
+    display: none;
+
+    background: none;
+    border: none;
+
+    color: var(--cor-secundaria);
+    font-size: 28px;
+}
+
+
+/* =========================================
+   3. APRESENTAÇÃO (HERO)
+========================================= */
+
+.hero {
+    min-height: 620px;
+    padding: 80px 8%;
+
+    background: linear-gradient(
+        120deg,
+        #F5EBD8,
+        #EBDCC3
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Conteúdo do Hero */
+.hero-conteudo {
+    max-width: 550px;
+}
+
+/* Pequenos títulos das seções */
+.subtitulo {
+    display: block;
+
+    color: var(--cor-principal);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+/* Título principal */
+.hero h1 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.15;
+
+    color: var(--cor-principal);
+
+    margin-bottom: 25px;
+}
+
+/* Parágrafo */
+.hero p {
+    color: var(--cor-texto-claro);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+}
+
+/* Botão principal */
+.btn-principal {
+    display: inline-block;
+
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+
+    padding: 16px 25px;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: var(--cor-texto);
+    transform: translateY(-4px);
+}
+
+/* Imagem do Hero */
+.hero-imagem {
+    width: 48%;
+    max-width: 550px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    border-radius: 12px;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   4. SOBRE A PIZZARIA
+========================================= */
+
+.sobre {
+    min-height: 550px;
+    padding: 100px 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+    background-color: var(--cor-branca);
+}
+
+/* Imagem */
+.sobre-imagem {
+    width: 45%;
+    max-width: 500px;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Texto */
+.sobre-conteudo {
+    max-width: 500px;
+}
+
+.sobre h2 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(32px, 4vw, 45px);
+
+    color: var(--cor-principal);
+
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.sobre p {
+    color: var(--cor-texto-claro);
+
+    font-size: 14px;
+    line-height: 2;
+
+    margin-bottom: 30px;
+}
+
+/* Botão secundário */
+.btn-secundario {
+    display: inline-block;
+
+    border: 1px solid var(--cor-principal);
+    color: var(--cor-principal);
+
+    padding: 14px 22px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+}
+
+
+/* =========================================
+   5. CARDÁPIO
+========================================= */
+
+.cardapio {
+    padding: 100px 8%;
+    background-color: var(--cor-secundaria);
+}
+
+/* Título da seção */
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-secao h2 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(35px, 4vw, 48px);
+
+    color: var(--cor-principal);
+
+    margin-bottom: 15px;
+}
+
+.titulo-secao p {
+    color: var(--cor-texto-claro);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Botões das categorias */
+.categorias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 45px;
+}
+
+.categoria {
+    border: 1px solid var(--cor-principal);
+    background-color: transparent;
+
+    color: var(--cor-principal);
+
+    padding: 12px 22px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.categoria:hover,
+.categoria.ativa {
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+}
+
+/* Grade dos produtos */
+.produtos {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Card individual */
+.produto-card {
+    background-color: var(--cor-branca);
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Imagem do produto */
+.produto-card img {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+}
+
+/* Informações */
+.produto-info {
+    padding: 22px;
+}
+
+.produto-info h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 22px;
+
+    color: var(--cor-principal);
+
+    margin-bottom: 10px;
+}
+
+.produto-info p {
+    color: var(--cor-texto-claro);
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+/* Preço */
+.produto-preco {
+    color: var(--cor-principal);
+
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   6. PROMOÇÕES
+========================================= */
+
+.promocoes {
+    min-height: 420px;
+    padding: 90px 10%;
+
+    background: linear-gradient(
+        120deg,
+        #7B2525,
+        #4D1717
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.promocoes-conteudo {
+    max-width: 700px;
+}
+
+.promocoes .subtitulo {
+    color: var(--cor-destaque);
+}
+
+.promocoes h2 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(32px, 4vw, 48px);
+
+    color: var(--cor-branca);
+
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.promocoes p {
+    color: var(--cor-secundaria);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+.promocoes .btn-principal {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
+}
+
+.promocoes .btn-principal:hover {
+    background-color: var(--cor-secundaria);
+}
+
+
+/* =========================================
+   7. CONTATO
+========================================= */
+
+.contato {
+    padding: 100px 8%;
+    background-color: var(--cor-branca);
+
+    text-align: center;
+}
+
+/* Informações de contato */
+.contato-info {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contato-item {
+    padding: 30px 20px;
+
+    background-color: var(--cor-secundaria);
+    border-radius: 8px;
+}
+
+.contato-item h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-principal);
+
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.contato-item p {
+    color: var(--cor-texto-claro);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Botão WhatsApp */
+.btn-whatsapp {
+    display: inline-block;
+
+    background-color: #238B55;
+    color: var(--cor-branca);
+
+    padding: 16px 25px;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #176B40;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   8. RODAPÉ (FOOTER)
+========================================= */
+
+.rodape {
+    padding: 70px 8% 25px;
+
+    background-color: var(--cor-principal);
+    color: var(--cor-secundaria);
+}
+
+/* Conteúdo do rodapé */
+.rodape-conteudo {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+}
+
+/* Nome da pizzaria */
+.rodape-marca h2 {
+    font-family: var(--fonte-titulo);
+    font-size: 30px;
+
+    color: var(--cor-destaque);
+    margin-bottom: 15px;
+}
+
+.rodape-marca p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Títulos do rodapé */
+.rodape-conteudo h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 20px;
+
+    color: var(--cor-destaque);
+    margin-bottom: 20px;
+}
+
+/* Links */
+.rodape-links,
+.rodape-redes {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.rodape-links a,
+.rodape-redes a {
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.rodape-links a:hover,
+.rodape-redes a:hover {
+    color: var(--cor-destaque);
+    padding-left: 5px;
+}
+
+/* Parte final */
+.rodape-final {
+    max-width: 1200px;
+    margin: 55px auto 0;
+
+    padding-top: 25px;
+    border-top: 1px solid rgba(245, 235, 216, 0.25);
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.rodape-final p {
+    color: #E4D5C0;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   9. RESPONSIVIDADE
+========================================= */
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    /* Menu */
+    .nav-links {
+        gap: 15px;
+    }
+
+    .navbar {
+        width: 94%;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 70px 5%;
+        gap: 30px;
+    }
+
+    /* Sobre */
+    .sobre {
+        padding: 80px 6%;
+        gap: 35px;
+    }
+
+    /* Cardápio */
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Rodapé */
+    .rodape-conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    /* Menu */
+    .navbar {
+        min-height: 75px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .btn-pedido {
+        display: none;
+    }
+
+    .menu-mobile {
+        display: block;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: auto;
+        padding: 70px 7%;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-imagem {
+        width: 100%;
+    }
+
+    /* Sobre */
+    .sobre {
+        padding: 70px 7%;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-imagem {
+        width: 100%;
+    }
+
+    /* Cardápio */
+    .cardapio {
+        padding: 70px 6%;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .produto-card img {
+        height: 240px;
+    }
+
+    /* Promoções */
+    .promocoes {
+        padding: 75px 7%;
+    }
+
+    /* Contato */
+    .contato {
+        padding: 70px 6%;
+    }
+
+    .contato-info {
+        grid-template-columns: 1fr;
+    }
+
+    /* Rodapé */
+    .rodape {
+        padding: 60px 7% 25px;
+    }
+
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .rodape-final {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+}
